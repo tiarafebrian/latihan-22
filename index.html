@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>HTML</title>
+  
+  <!-- HTML -->
+  
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>logika perbandingan</h1>
+  
+  <p id="hasil"></p>
+  
+  <script>
+//   const hasil = document.getElementById('hasil')
+    // lebih besar >
+    // lebih kecil <
+//    document.getElementById('hasil').append('7 > 5 = ',7 >5) // true
+//    document.getElementById('hasil').append('',7 < 9) //true
+
+   // lebih besar atau sama dengan>=
+   //hasil.append(7 >= 7) //true
+   //hasil.append(7 >= 8) //false
+   
+   //lebih kecil atau sama dengan <=
+   //hasil.append(7 <= 8) // true
+   
+   //const nilai = prompt('berapa nilai kamu?')
+   
+   //if (nilai >= 65) {
+    // hasil.append('HORE KAMU LULUS')
+   //} else if (nilai <65) {
+     //hasil.append('WADUH TIDAK LULUS')
+   //}
+   
+   // operator logika OR || and AND &&
+   //if (nilai >= 0 && nilai < 50) {
+     //hasil.append('KAMU MENDAPAT NILAI C')
+   //} else if (nilai >= 50 && nilai <70) {
+     //hasil.append('KAMU MENDAPAT NILAI B')
+   //} else if (nilai >= 70 && nilai <= 100) {
+     //hasil.append('KAMU MENDAPAT NILAI A')
+   //else {
+       //hasil.append('NILAI KAMU BODONG')
+     //}
+     
+    const jam = prompt('jam berapa sekarang?')
+     
+    if(jam >= 7 || jam > 14) {
+   hasil.append('BUKAN WAKTUNYA SEKOLAH')
+     } else if (jam >= 7 && jam <= 10) {
+       hasil.append('WAKTUNYA BELAJAR DI KELAS')
+     }
+     
+  </script>
+</body>
+</html>
